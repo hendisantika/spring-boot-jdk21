@@ -1,5 +1,5 @@
 # Use Maven to build the application
-FROM maven:3.9-eclipse-temurin-26 AS build
+FROM maven:3.10.0-eclipse-temurin-27 AS build
 
 # Set the working directory for the build
 WORKDIR /app
